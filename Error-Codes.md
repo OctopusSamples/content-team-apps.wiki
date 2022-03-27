@@ -20,6 +20,9 @@ Once the AWS account has been updated with the correct permissions, [manually re
 
 ## AppBuilder-Infrastructure-OctopusSpaceFailed
 
-The GitHub Actions workflow failed to create an Octopus space. This is likely due to Octopus permissions errors. Ensure the account associated with the API key entered in the App Builder wizard must have the **CreateSpace** permission. Also ensure the API key has not expired.
+The GitHub Actions workflow failed to create an Octopus space. This is likely due to Octopus permissions errors. Ensure the account associated with the API key entered in the App Builder wizard must have the **CreateSpace** permission. 
+
+If you see the error `octopus deploy api returned an error on endpoint ***/api`, ensure the API key is valid and has not expired. To update the API key, generate a new one and copy it into the `OCTOPUS_APIKEY` GitHub Actions secret.
+
 
 Once the Octopus account has been updated with the correct permissions, [manually rerun](https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow) the GitHub Actions workflow.
