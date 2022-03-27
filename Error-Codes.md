@@ -15,3 +15,7 @@ Once the AWS account has been updated with the correct permissions, [manually re
 ## AppBuilder-Infrastructure-ECRFailed
 
 The GitHub Actions workflow failed to create an ECR repository. This is likely due to AWS IAM permissions errors. See the [AWS documentation](https://docs.aws.amazon.com/AmazonECR/latest/userguide/repository-create.html) for more information on creating ECR repository.
+
+## AppBuilder-Infrastructure-OctopusSpaceFailed
+
+The GitHub Actions workflow failed to create an Octopus space. This is likely due to Octopus permissions errors. Ensure the account associated with the API key entered in the App Builder wizard must have the **CreateSpace** permission.
