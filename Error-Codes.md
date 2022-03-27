@@ -11,3 +11,7 @@ Once the AWS account has been updated with the correct permissions, [manually re
 The GitHub Actions workflow failed to create an S3 bucket to hold the Terraform state files. This is likely due to AWS IAM permissions errors. See the [AWS documentation](https://docs.aws.amazon.com/AmazonS3/latest/userguide/create-bucket-overview.html) for more details on the permissions required to create an S3 bucket.
 
 Once the AWS account has been updated with the correct permissions, [manually rerun](https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow) the GitHub Actions workflow.
+
+## AppBuilder-Infrastructure-ECRFailed
+
+The GitHub Actions workflow failed to create an ECR repository. This is likely due to AWS IAM permissions errors. See the [AWS documentation](https://docs.aws.amazon.com/AmazonECR/latest/userguide/repository-create.html) for more information on creating ECR repository.
