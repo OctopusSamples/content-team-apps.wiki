@@ -3,3 +3,11 @@
 The script running `eksctl` failed to create the EKS cluster. There are many reasons why `eksctl` might fail, and the exact cause is likely to be found in the Octopus task verbose logs.
 
 Common issues relate to AWS permissions. The `eksctl` tool lists the [minimum permissions required to deploy a cluster in their documentation](https://eksctl.io/usage/minimum-iam-policies/), so ensure the account associated with the AWS access key entered in the App Builder wizard have these permissions.
+
+Once the AWS account has been updated with the correct permissions, [manually rerun](https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow) the GitHub Actions workflow.
+
+## AppBuilder-Infrastructure-S3Failed
+
+The GitHub Actions workflow failed to create an S3 bucket to hold the Terraform state files. This is likely due to AWS IAM permissions errors. See the [AWS documentation](https://docs.aws.amazon.com/AmazonS3/latest/userguide/create-bucket-overview.html) for more details on the permissions required to create an S3 bucket.
+
+Once the AWS account has been updated with the correct permissions, [manually rerun](https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow) the GitHub Actions workflow.
