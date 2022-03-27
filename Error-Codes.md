@@ -26,5 +26,8 @@ If you see the error `octopus deploy api returned an error on endpoint ***/api`,
 
 To update the API key, generate a new one and copy it into the `OCTOPUS_APIKEY` GitHub Actions secret.
 
-
 Once the Octopus account has been updated with the correct permissions, or a new key has been saved into GitHub Actions, [manually rerun](https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow) the GitHub Actions workflow.
+
+## AppBuilder-Infrastructure-OctopusProjectFailed
+
+The GitHub Actions workflow failed to populate an Octopus space. This may be an issue with the [Octopus Terraform provider](https://registry.terraform.io/providers/OctopusDeployLabs/octopusdeploy/latest/docs).
