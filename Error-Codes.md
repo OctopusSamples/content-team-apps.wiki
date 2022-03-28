@@ -31,3 +31,7 @@ Once the Octopus account has been updated with the correct permissions, or a new
 ## AppBuilder-Infrastructure-OctopusProjectFailed
 
 The GitHub Actions workflow failed to populate an Octopus space. This may be an issue with the [Octopus Terraform provider](https://registry.terraform.io/providers/OctopusDeployLabs/octopusdeploy/latest/docs).
+
+## AppBuilder-Infrastructure-OctopusSharedResourceFailed
+
+The GitHub Actions workflow failed to populate an Octopus space. This may be an issue with the [Octopus Terraform provider](https://registry.terraform.io/providers/OctopusDeployLabs/octopusdeploy/latest/docs).
