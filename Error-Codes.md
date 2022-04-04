@@ -54,3 +54,9 @@ This error indicates that one or more of those resources could not be found. Pos
 
 You may try deleting the ECS cluster with the `ecs-cli down` command and rebuild the cluster by rerunning the `Create ECS Cluster
 ` project.
+
+## AppBuilder-Infrastructure-ECSFailed
+
+This error indicates that the ECS cluster was not successfully created. You can find more details in the Octopus verbose logs.
+
+The likely cause is permissions issues. Ensure the user associated with the AWS access key has permission to create a new cluster with `ecs-cli`.
