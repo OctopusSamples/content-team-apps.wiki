@@ -51,3 +51,6 @@ This error indicates that one or more of those resources could not be found. Pos
 * The resources were deleted.
 * The AWS account does not have the correct permissions to list subnets, vpcs, or security groups.
 * The tags that were expected to be found on these resources (specifically the `tag:aws:cloudformation:stack-name` tag) were deleted.
+
+You may try deleting the ECS cluster with the `ecs-cli down` command and rebuild the cluster by rerunning the `Create ECS Cluster
+` project.
