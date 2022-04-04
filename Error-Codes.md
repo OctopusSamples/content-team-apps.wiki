@@ -41,3 +41,13 @@ The GitHub Actions workflow failed to populate an Octopus space. This may be an 
 ## AppBuilder-Infrastructure-OctopusSharedResourceFailed
 
 The GitHub Actions workflow failed to populate an Octopus space. This may be an issue with the [Octopus Terraform provider](https://registry.terraform.io/providers/OctopusDeployLabs/octopusdeploy/latest/docs).
+
+## AppBuilder-Infrastructure-ECSResourceLookupFailed
+
+In order to deploy the ECS service, we must know the subnets and security groups associated with the ECS cluster created with `esc-cli` using the instructions at https://docs.aws.amazon.com/AmazonECS/latest/developerguide/ecs-cli-tutorial-fargate.html.
+
+This error indicates that one or more of those resources could not be found. Possible causes are:
+
+* The resources were deleted.
+* The AWS account does not have the correct permissions to list subnets, vpcs, or security groups.
+* The tags that were expected to be found on these resources (specifically the `tag:aws:cloudformation:stack-name` tag) were deleted.
