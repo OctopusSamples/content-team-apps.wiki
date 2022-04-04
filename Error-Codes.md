@@ -60,3 +60,7 @@ You may try deleting the ECS cluster with the `ecs-cli down` command and rebuild
 This error indicates that the ECS cluster was not successfully created. You can find more details in the Octopus verbose logs.
 
 The likely cause is permissions issues. Ensure the user associated with the AWS access key has permission to create a new cluster with `ecs-cli`.
+
+The ECS cluster is created via CloudFormation. You may be able to find more information  about why the cluster failed in the CloudFormation events. In the screenshot below you can see an example where the cluster failed due to insufficient permissions:
+
+![image](https://user-images.githubusercontent.com/160104/161639829-93893d98-2097-448b-bfd2-2e0aff889982.png)
