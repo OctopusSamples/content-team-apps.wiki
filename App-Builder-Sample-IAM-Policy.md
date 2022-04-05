@@ -7,6 +7,11 @@ Be sure to replace `<account-id>` with the ID of your own AWS account.
     "Version": "2012-10-17",
     "Statement": [
         {
+            "Action": "iam:ListPolicies",
+            "Effect": "Allow",
+            "Resource": "*"
+        },
+        {
             "Action": "s3:CreateBucket",
             "Effect": "Allow",
             "Resource": "*"
