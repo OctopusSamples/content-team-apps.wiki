@@ -6,6 +6,8 @@ Common issues relate to AWS permissions. The `eksctl` tool lists the [minimum pe
 
 A sample IAM policy can be found [here](https://github.com/OctopusSamples/content-team-apps/wiki/App-Builder-Sample-IAM-Policy).
 
+You may also find that certain regions don't have capacity to create a new cluster. Errors like `Cannot create cluster 'app-builder-mcasperson-development' because us-east-1e, the targeted availability zone, does not currently have sufficient capacity to support the cluster` can be resolved by creating the cluster in a different region.
+
 Once the AWS account has been updated with the correct permissions, [manually rerun](https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow) the Octopus deployment project.
 
 ## AppBuilder-Infrastructure-S3Failed
