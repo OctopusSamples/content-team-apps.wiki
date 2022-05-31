@@ -69,7 +69,7 @@ The ECS cluster is created via CloudFormation. You may be able to find more info
 
 ![image](https://user-images.githubusercontent.com/160104/161639829-93893d98-2097-448b-bfd2-2e0aff889982.png)
 
-### Custom cluster
+### Custom or orphaned cluster
 
 You may also encounter this error if the ECS cluster was created manually without the `ecs-cli` tool, or if the CloudFormation stack that originally created the cluster did not delete successfully.
 
