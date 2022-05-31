@@ -71,7 +71,7 @@ The ECS cluster is created via CloudFormation. You may be able to find more info
 
 ### Custom or orphaned cluster
 
-You may also encounter this error if the ECS cluster was created manually without the `ecs-cli` tool, or if the CloudFormation stack that originally created the cluster did not delete successfully.
+You may also encounter this error if the ECS cluster the `ECS Cluster` project expects to find was created manually without the `ecs-cli` tool, or if the CloudFormation stack that originally created the cluster did not delete successfully.
 
 Octopus Workflow Builder expects to find subnets and VPCs with tags assigned by `ecs-cli` as it creates a new cluster. These tags are not available if the cluster was manually created. 
 
