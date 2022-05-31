@@ -55,7 +55,7 @@ This error indicates that one or more of those resources could not be found. Pos
 * The tags that were expected to be found on these resources (specifically the `tag:aws:cloudformation:stack-name` tag) were deleted.
 * The CloudFormation stack created by `ecs-cli` was deleted, but did not clean up the ECS cluster. This leaves the infrastructure in an inconsistent state where the cluster exists but the VPCs or subnets do not.
 
-You may try deleting the ECS cluster with the `ecs-cli down` command and rebuild the cluster by rerunning the `Create ECS Cluster
+You may try deleting the ECS cluster with the `ecs-cli down` command and rebuild the cluster by rerunning the `ECS Cluster
 ` project.
 
 ## AppBuilder-Infrastructure-ECSFailed
