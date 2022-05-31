@@ -53,6 +53,7 @@ This error indicates that one or more of those resources could not be found. Pos
 * The resources were deleted.
 * The AWS account does not have the correct permissions to list subnets, vpcs, or security groups.
 * The tags that were expected to be found on these resources (specifically the `tag:aws:cloudformation:stack-name` tag) were deleted.
+* The CloudFormation stack created by `ecs-cli` was deleted, but did not clean up the ECS cluster. This leaves the infrastructure in an inconsistent state where the cluster exists but the VPCs or subnets do not.
 
 You may try deleting the ECS cluster with the `ecs-cli down` command and rebuild the cluster by rerunning the `Create ECS Cluster
 ` project.
@@ -69,10 +70,3 @@ The ECS cluster is created via CloudFormation. You may be able to find more info
 
 ![image](https://user-images.githubusercontent.com/160104/161639829-93893d98-2097-448b-bfd2-2e0aff889982.png)
 
-### Custom or orphaned cluster
-
-You may also encounter this error if the ECS cluster the `ECS Cluster` project expects to find was created manually without the `ecs-cli` tool, or if the CloudFormation stack that originally created the cluster did not delete successfully.
-
-Octopus Workflow Builder expects to find subnets and VPCs with tags assigned by `ecs-cli` as it creates a new cluster. These tags are not available if the cluster was manually created. 
-
-The subnet and VPC may also not be available if the CloudFormation stack created by `ecs-cli` was deleted, but the delete process did not successfully remove the ECS cluster. This leaves the cluster in place, meaning the `ECS Cluster` project assumes that the associated VPC and subnets are also available when they may not be.
