@@ -7,3 +7,4 @@ The Workflow Builder is tested with the following built-in policies for deployin
 * AWSLambda_FullAccess 
 * AWSCloudFormationFullAccess 
 * AmazonS3FullAccess 
+* CloudWatchLogsFullAccess
