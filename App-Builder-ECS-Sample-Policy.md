@@ -1,4 +1,4 @@
-The App Builder is tested with the following built-in policies for deploying to ECS:
+The Workflow Builder is tested with the following built-in policies for deploying to ECS:
 
 * AmazonECS_FullAccess
 * AmazonS3FullAccess 
