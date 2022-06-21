@@ -5,3 +5,4 @@ The Workflow Builder is tested with the following built-in policies for deployin
 * AmazonAPIGatewayAdministrator 
 * AmazonVPCFullAccess 
 * AWSLambda_FullAccess 
+* AWSCloudFormationFullAccess 
