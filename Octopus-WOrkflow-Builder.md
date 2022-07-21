@@ -40,13 +40,13 @@ Kong Digital Innovation Benchmark 2021, available from [https://oc.to/DKo3ah](ht
 
 > Eighty-seven percent of respondents say their organizations have either already fully transitioned to entirely distributed architectures (microservices, serverless, etc.) or are currently using a mix of monolithic architectures and microservices. 
 
-![Kong Digital Innovation Benchmark 2021](2021-Digital-Innovation-Benchmark-Report-microservices.png)
+![Kong Digital Innovation Benchmark 2021](https://user-images.githubusercontent.com/160104/180313602-fbab5ab3-a66a-441d-a97d-b31d5672f2e7.png)
 
 ## Multiple language use
 
 One of the benefits of microservices is that it allows teams to write code in the best language for the job. The DataDog State of Serverless, available from [https://oc.to/rL9vbo](https://oc.to/rL9vbo), shows the majority of large organizations deploy serverless functions in three or more languages:
 
-![The State of Serverless DataDog](The-State-of-Serverless-Datadog.png)
+![The State of Serverless DataDog](https://user-images.githubusercontent.com/160104/180313635-61b4ff76-8f89-425d-be88-db77345ade34.png)
 
 ## Kubernetes adoption
 
@@ -54,21 +54,21 @@ Kubernetes has done much to popularize declarative resource management with its 
 
 The JetBrains DevOps The State of Developer Ecosystem in 2021, available from [https://oc.to/OKQzSJ](https://oc.to/OKQzSJ), report shows 37% of respondents use Kubernetes in production, and 7% using EKS, which is Amazon's managed Kubernetes service:
 
-![DevOps The State of Developer Ecosystem in 2021](DevOps-The-State-of-Developer-Ecosystem-in-2021-Infographic-JetBrains-Developer-Tools-for-Professionals-and-Teams.png)
+![DevOps The State of Developer Ecosystem in 2021](https://user-images.githubusercontent.com/160104/180313673-0aecbdc1-8c44-4ca4-be9d-694712dd566b.png)
 
 The GitLab DevSecOps 2021 survey, available from [https://oc.to/OE41eQ](https://oc.to/OE41eQ), shows 46% of organizations have adopted Kubernetes:
 
-![](gitlab-devsecops-2021-survey-results-k8s.png)
+![](https://user-images.githubusercontent.com/160104/180313706-f4e76218-1aa8-4778-a2f4-a1833e2d178c.png)
 
 The Red Hat State of Enterprise Open Source 2021, available from [https://oc.to/luuCdF](https://oc.to/luuCdF), shows 66% of respondents rate Kubernetes as extremely or very important to cloud-native application strategies:
 
-![](rh-enterprise-open-source-report-f27565-202101-en-pdf.png)
+![image](https://user-images.githubusercontent.com/160104/180313728-f904739e-103d-4b51-a64f-702d86862a2d.png)
 
 ## GitOps, policy as code, and documentation as code adoption
 
 The InfoQ DevOps and Cloud InfoQ Trends Report June 2022, available from [https://oc.to/cY97Dx](https://oc.to/cY97Dx), lists yet more trends relating to code centric DevOps practices, with GitOps being adopted by an early majority and both policy as code and documentation as code implemented by early adopters:
 
-![DevOps and Cloud InfoQ Trends Report June 2022](DevOps-and-Cloud-InfoQ-Trends-Report-June-2022.png)
+![DevOps and Cloud InfoQ Trends Report June 2022](https://user-images.githubusercontent.com/160104/180313770-d4e58b36-2594-49ca-aac4-25c2683c0644.png)
 
 ## Everything is code now
 
