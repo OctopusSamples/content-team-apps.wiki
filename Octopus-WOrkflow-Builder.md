@@ -579,7 +579,7 @@ The output displayed by the tool includes detailed information on the arguments,
 
 The final section of the output, under the `ADAPTIVE CARD EXAMPLE` heading, is an Adaptive Card JSON file ready to be saved in the `cards` directory and referenced by the `index.json` file:
 
-![Adaptive Card example](adaptive-card-example.png)
+![Adaptive Card example](https://user-images.githubusercontent.com/160104/180313920-827f8221-1c24-4b9e-9000-4ec09188179b.png)
 
 The `yeoman-inspector` tool makes it trivial to create a basic Adaptive Card for generating template projects. The resulting JSON files can then be tweaked to further restrict the options presented to the end user, to add additional validation rules (see [https://oc.to/K2Ze7i](https://oc.to/K2Ze7i) for documentation on Adaptive Card input validation), or to make the card more visually appealing.
 
