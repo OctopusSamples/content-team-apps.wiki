@@ -36,7 +36,7 @@ NGINX State of Modern App Delivery 2020, available from [https://oc.to/VE9mbt](h
 
 ![The State of Modern App Delivery 2020 microservices](https://user-images.githubusercontent.com/160104/180313522-2bbef227-2034-4c42-bccd-2c91c734c759.png)
 
-Kong Digital Innovation Benchmark 2021, available from [https://oc.to/DKo3ah](https://oc.to/DKo3ah), shows a majority of respondents have fully or partial adopted microservices:
+Kong Digital Innovation Benchmark 2021, available from [https://oc.to/DKo3ah](https://oc.to/DKo3ah), shows a majority of respondents have fully or partially adopted microservices:
 
 > Eighty-seven percent of respondents say their organizations have either already fully transitioned to entirely distributed architectures (microservices, serverless, etc.) or are currently using a mix of monolithic architectures and microservices. 
 
