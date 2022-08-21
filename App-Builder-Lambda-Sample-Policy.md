@@ -9,4 +9,5 @@ The Workflow Builder is tested for deploying to Lambda with a user that has the 
 * AmazonS3FullAccess 
 * CloudWatchLogsFullAccess
 
-![image](https://user-images.githubusercontent.com/160104/185812173-0fa5eec9-4484-4e0b-b9fa-2df404d15319.png)
+![image](https://user-images.githubusercontent.com/160104/185812198-1da54dfd-4342-41a0-b8e9-93ef37c0a020.png)
+
