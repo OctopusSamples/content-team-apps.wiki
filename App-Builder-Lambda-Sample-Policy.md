@@ -1,4 +1,4 @@
-The Workflow Builder is tested with the following built-in policies for deploying to Lambda:
+The Workflow Builder is tested for deploying to Lambda with a user that has the following built-in policies assigned:
 
 * AmazonRDSFullAccess 
 * AmazonEC2ContainerRegistryFullAccess 
